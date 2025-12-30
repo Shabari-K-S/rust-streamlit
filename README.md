@@ -38,7 +38,7 @@ The server is typically started using Axum’s `axum::serve` with a `tokio::net:
 
 Create an app with UI elements and a compute callback:
 
-```
+```rust
 use rust_streamlit::StreamlitApp;
 
 #[tokio::main]
